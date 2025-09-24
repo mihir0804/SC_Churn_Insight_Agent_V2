@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Interface | SC-Churn-Insight-Agent</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AI Agent Control Deck</h1>
+            <p class="subtitle">A modern interface for interacting with powerful AI agents.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="grid-container">
+            <!-- Agent Profile Section -->
+            <div class="card agent-profile">
+                <h2>Agent Profile</h2>
+                <div id="agent-profile-content">
+                    <!-- Dynamic content will be loaded here by JavaScript -->
+                    <div class="placeholder">Loading Agent Details...</div>
+                </div>
+            </div>
+
+            <!-- Agent Interaction Section -->
+            <div class="card agent-interaction">
+                <h2>New Task</h2>
+                <form id="agent-task-form">
+                    <div class="form-group">
+                        <label for="objective">Objective</label>
+                        <input type="text" id="objective" name="objective" placeholder="e.g., Forecast demand for next 12 weeks" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="data_sources">Data Sources</label>
+                        <input type="text" id="data_sources" name="data_sources" placeholder="e.g., s3://company/data/sales.parquet">
+                    </div>
+                     <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority" name="priority">
+                            <option value="accuracy">Accuracy</option>
+                            <option value="speed">Speed</option>
+                            <option value="explainability">Explainability</option>
+                            <option value="cost">Cost</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Execute Task</button>
+                </form>
+
+                <div class="results-container">
+                    <h3>Agent Output</h3>
+                    <pre id="agent-output" class="output-box">
+<span class="placeholder-text">Agent response will appear here...</span>
+                    </pre>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Agent Interface v1.1.0</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
